@@ -1,0 +1,13 @@
+Image Batches shape: torch.Size([64, 1, 28, 28])
+Label Batches shape: torch.Size([64])
+pixel Range: -1.0 1.0
+Model output shape: [64, 10]
+Cross-entropy check: 2.3269
+Trainable parameters: 109,386
+Training on cpu
+LR 0.001 | epoch 1/5 | train 0.4794, 86.10% | validation 0.2958, 91.47%
+LR 0.001 | epoch 2/5 | train 0.2433, 92.71% | validation 0.2199, 93.30%
+LR 0.001 | epoch 3/5 | train 0.1815, 94.57% | validation 0.1893, 94.35%
+LR 0.001 | epoch 4/5 | train 0.1465, 95.62% | validation 0.1560, 95.52%
+LR 0.001 | epoch 5/5 | train 0.1225, 96.28% | validation 0.1364, 95.97%
+Best validation result: {'learning_rate': 0.001, 'epoch': 5, 'train_loss': 0.12253548181056977, 'train_accuracy': 0.9628148148148148, 'validation_loss': 0.13639306794603664, 'validation_accuracy': 0.9596666666666667}

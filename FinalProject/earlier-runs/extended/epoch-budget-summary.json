@@ -1,0 +1,87 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.15.0+cpu",
+  "torch_threads": 2,
+  "torch_interop_threads": 1,
+  "source_notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f",
+  "train_images": 54000,
+  "validation_images": 6000,
+  "batch_size": 64,
+  "training_iterations_per_epoch": 844,
+  "seed": 42,
+  "trials_by_epoch_budget": {
+    "5": {
+      "0.001": {
+        "learning_rate": 0.001,
+        "epoch": 5,
+        "train_loss": 0.09903643453617891,
+        "train_accuracy": 0.9686666666666667,
+        "validation_loss": 0.13296347624063493,
+        "validation_accuracy": 0.9615,
+        "selected_training_iterations": 4220,
+        "checkpoint": "mnist-mlp-lr-0.001-budget-5.pt",
+        "sha256": "e10c4d54578786e877c3140412aee0db4bd8cd9d127dad5708423b1bda90c753"
+      },
+      "0.0003": {
+        "learning_rate": 0.0003,
+        "epoch": 5,
+        "train_loss": 0.15376059291980884,
+        "train_accuracy": 0.9544444444444444,
+        "validation_loss": 0.1618206846912702,
+        "validation_accuracy": 0.9505,
+        "selected_training_iterations": 4220,
+        "checkpoint": "mnist-mlp-lr-0.0003-budget-5.pt",
+        "sha256": "a042fe38a82ac13c6aacb8c2ecb323b2b0cea2641e8699a2a8d5d6a574125175"
+      }
+    },
+    "10": {
+      "0.001": {
+        "learning_rate": 0.001,
+        "epoch": 10,
+        "train_loss": 0.0561384406398154,
+        "train_accuracy": 0.9814259259259259,
+        "validation_loss": 0.10036461089551449,
+        "validation_accuracy": 0.9711666666666666,
+        "selected_training_iterations": 8440,
+        "checkpoint": "mnist-mlp-lr-0.001-budget-10.pt",
+        "sha256": "6f71f97d09f9e0cb8c5a45202c06f1d757b0b72e64a22a584ee44c11c876099b"
+      },
+      "0.0003": {
+        "learning_rate": 0.0003,
+        "epoch": 10,
+        "train_loss": 0.07979212092304672,
+        "train_accuracy": 0.975925925925926,
+        "validation_loss": 0.11887932582696278,
+        "validation_accuracy": 0.9631666666666666,
+        "selected_training_iterations": 8440,
+        "checkpoint": "mnist-mlp-lr-0.0003-budget-10.pt",
+        "sha256": "00d5b7c6fbad96a806e55291dafe0f0a0310c8cb859de64445725599b0bf6a79"
+      }
+    }
+  },
+  "selected_by_epoch_budget": {
+    "5": {
+      "learning_rate": 0.001,
+      "epoch": 5,
+      "train_loss": 0.09903643453617891,
+      "train_accuracy": 0.9686666666666667,
+      "validation_loss": 0.13296347624063493,
+      "validation_accuracy": 0.9615,
+      "selected_training_iterations": 4220,
+      "checkpoint": "mnist-mlp-lr-0.001-budget-5.pt",
+      "sha256": "e10c4d54578786e877c3140412aee0db4bd8cd9d127dad5708423b1bda90c753"
+    },
+    "10": {
+      "learning_rate": 0.001,
+      "epoch": 10,
+      "train_loss": 0.0561384406398154,
+      "train_accuracy": 0.9814259259259259,
+      "validation_loss": 0.10036461089551449,
+      "validation_accuracy": 0.9711666666666666,
+      "selected_training_iterations": 8440,
+      "checkpoint": "mnist-mlp-lr-0.001-budget-10.pt",
+      "sha256": "6f71f97d09f9e0cb8c5a45202c06f1d757b0b72e64a22a584ee44c11c876099b"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "localL2",
+  "n_params": 378442,
+  "val_loss": 0.039700526744127274,
+  "val_correct": 5924,
+  "mnist_test_loss": 0.03743427246809006,
+  "mnist_correct": 9876,
+  "class_correct": 232,
+  "class_count": 300,
+  "by_group": [
+    20,
+    17,
+    24,
+    28,
+    29,
+    22,
+    24,
+    19,
+    23,
+    7,
+    19
+  ],
+  "by_digit": [
+    23,
+    23,
+    27,
+    26,
+    24,
+    25,
+    20,
+    22,
+    20,
+    22
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "5bfd22fff468b3d7e985ddb2e80f0a0919d5ce5d63bf90ca4bc64d1456c3bad8",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

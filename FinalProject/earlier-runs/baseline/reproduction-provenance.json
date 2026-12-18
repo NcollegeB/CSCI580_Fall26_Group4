@@ -1,0 +1,69 @@
+{
+  "source_notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f",
+  "saved_outputs_match": {
+    "all_training_epochs": false,
+    "selected_checkpoint": false,
+    "mnist_test": false,
+    "class_sample_predictions": true,
+    "evaluation_report": false,
+    "published_accuracy_counts": false
+  },
+  "source_adjustments": [
+    "Set local data paths and disabled downloads.",
+    "Set two PyTorch intra-op threads and one inter-op thread for this run.",
+    "Added a final cell to export and verify weights, metrics, and predictions."
+  ],
+  "class_summary": {
+    "1": {
+      "n": 30,
+      "correct": 14
+    },
+    "2": {
+      "n": 30,
+      "correct": 8
+    },
+    "3": {
+      "n": 30,
+      "correct": 22
+    },
+    "4": {
+      "n": 30,
+      "correct": 29
+    },
+    "5": {
+      "n": 30,
+      "correct": 28
+    },
+    "6": {
+      "n": 30,
+      "correct": 19
+    },
+    "7": {
+      "n": 30,
+      "correct": 18
+    },
+    "8": {
+      "n": 30,
+      "correct": 14
+    },
+    "9": {
+      "n": 30,
+      "correct": 22
+    },
+    "10": {
+      "n": 10,
+      "correct": 4
+    },
+    "11": {
+      "n": 20,
+      "correct": 18
+    }
+  },
+  "mnist_files": {
+    "t10k-images-idx3-ubyte": "0fa7898d509279e482958e8ce81c8e77db3f2f8254e26661ceb7762c4d494ce7",
+    "t10k-labels-idx1-ubyte": "ff7bcfd416de33731a308c3f266cc351222c34898ecbeaf847f06e48f7ec33f2",
+    "train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+    "train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+  },
+  "note": "The historical notebook metadata did not record the Colab dependencies, CPU thread count, or checkpoint hash."
+}

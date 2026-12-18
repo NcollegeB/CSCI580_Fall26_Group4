@@ -1,0 +1,38 @@
+{
+  "name": "mix",
+  "n_params": 569226,
+  "val_loss": 0.03385990113019943,
+  "val_correct": 5928,
+  "mnist_test_loss": 0.03428679332137108,
+  "mnist_correct": 9898,
+  "class_correct": 241,
+  "class_count": 300,
+  "by_group": [
+    20,
+    20,
+    26,
+    30,
+    29,
+    21,
+    25,
+    19,
+    24,
+    7,
+    20
+  ],
+  "by_digit": [
+    23,
+    24,
+    29,
+    26,
+    25,
+    25,
+    22,
+    26,
+    20,
+    21
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "9f4afb19b8e5cc5d70a94c115a16fb7ed1fb14242b70c2bcbf3d3cb17d84d957",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

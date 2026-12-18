@@ -1,0 +1,38 @@
+{
+  "name": "smooth",
+  "n_params": 378442,
+  "val_loss": 0.04141069948673248,
+  "val_correct": 5914,
+  "mnist_test_loss": 0.041842952370643616,
+  "mnist_correct": 9864,
+  "class_correct": 221,
+  "class_count": 300,
+  "by_group": [
+    20,
+    11,
+    26,
+    28,
+    29,
+    19,
+    26,
+    15,
+    23,
+    4,
+    20
+  ],
+  "by_digit": [
+    25,
+    21,
+    25,
+    24,
+    25,
+    24,
+    18,
+    22,
+    17,
+    20
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "eaa8191f405310e82827acdf21355c4767321285331c872e3f08b9a8dfab3069",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

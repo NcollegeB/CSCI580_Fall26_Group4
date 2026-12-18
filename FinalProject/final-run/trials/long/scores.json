@@ -1,0 +1,38 @@
+{
+  "name": "long",
+  "n_params": 109386,
+  "val_loss": 0.0897846445441246,
+  "val_correct": 5849,
+  "mnist_test_loss": 0.08244136720895767,
+  "mnist_correct": 9766,
+  "class_correct": 202,
+  "class_count": 300,
+  "by_group": [
+    17,
+    12,
+    24,
+    29,
+    27,
+    19,
+    19,
+    11,
+    21,
+    5,
+    18
+  ],
+  "by_digit": [
+    20,
+    22,
+    23,
+    24,
+    21,
+    23,
+    16,
+    21,
+    13,
+    19
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "714109df0156625f5cbeac270de61714c69987c369488d02621e9f0faab12b66",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

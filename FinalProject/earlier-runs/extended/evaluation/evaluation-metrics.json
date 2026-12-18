@@ -1,0 +1,26 @@
+{
+  "selected_by_validation": {
+    "learning_rate": 0.001,
+    "epoch": 10,
+    "train_loss": 0.0561384406398154,
+    "train_accuracy": 0.9814259259259259,
+    "validation_loss": 0.10036461089551449,
+    "validation_accuracy": 0.9711666666666666,
+    "selected_training_iterations": 8440,
+    "checkpoint": "mnist-mlp-lr-0.001-budget-10.pt",
+    "sha256": "6f71f97d09f9e0cb8c5a45202c06f1d757b0b72e64a22a584ee44c11c876099b"
+  },
+  "mnist_test_count": 10000,
+  "mnist_test_correct": 9731,
+  "mnist_test_accuracy": 0.9731,
+  "mnist_test_loss": 0.09084247078141197,
+  "class_test_count": 300,
+  "class_test_correct": 209,
+  "class_test_accuracy": 0.6966666666666667,
+  "change_vs_local_5_epoch_budget": {
+    "mnist_correct": 117,
+    "class_correct": 13,
+    "mnist_accuracy_percentage_points": 1.1699999999999933,
+    "class_accuracy_percentage_points": 4.333333333333334
+  }
+}

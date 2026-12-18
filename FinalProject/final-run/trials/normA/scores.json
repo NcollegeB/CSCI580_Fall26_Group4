@@ -1,0 +1,38 @@
+{
+  "name": "normA",
+  "n_params": 235914,
+  "val_loss": 0.05715666711330414,
+  "val_correct": 5895,
+  "mnist_test_loss": 0.05854014307260513,
+  "mnist_correct": 9835,
+  "class_correct": 217,
+  "class_count": 300,
+  "by_group": [
+    21,
+    13,
+    24,
+    30,
+    28,
+    20,
+    20,
+    13,
+    23,
+    5,
+    20
+  ],
+  "by_digit": [
+    22,
+    23,
+    24,
+    25,
+    24,
+    22,
+    20,
+    20,
+    18,
+    19
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "4617092cf8c65d730bf1af60ecfc0913b2fa763a982f371d3e866957a7d8130a",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

@@ -1,0 +1,25 @@
+Group 4    /    Model comparison, December 16, 2026
+
+Selected fully connected MLP
+Class handwriting 241/300 (80.33%). MNIST 9,898/10,000 (98.98%). Validation 5,928/6,000 (98.80%).
+The matched ten-epoch baseline got 209/300 on class images. The selected model fixed 37 mistakes and introduced five for a net gain of 32. Group 4 got 30/30. These are exploratory measurements on the same class dataset, which was evaluated repeatedly. No class data entered training or gradient updates. This comparison uses one seed.
+
+Using the saved model
+Group4-MLP.pt2 is the self-contained PyTorch exported model for inference, verified on PyTorch 2.15.0 CPU after a fresh load. Use the ExportedProgram loader in the PyTorch guide linked below. It accepts float32 tensors [batch, 1, 28, 28] produced by the original image pipeline. Batch size can range from 1 to 10,000. Outputs are ten raw scores per image. The maximum score's column is the predicted digit.
+mnist_mlp_best.pt is the matching PyTorch state dictionary. It requires the new architecture listed in layout.txt, including Flatten. It cannot be loaded into the original two-hidden-layer model. Use evaluation mode when scoring.
+The original notebook, source images, and repository are unchanged. The original notebook alone still runs the earlier model.
+
+Reproduction settings
+Input handling matches the project's existing Part 5. Grayscale, conditional inversion if median of border values exceeds 127, size fitting with padding where needed, ToTensor and Normalize(0.5, 0.5). No additional image processing, centering, or augmentation.
+The notebook's MNIST split uses seed 42, with 54,000 training and 6,000 validation images. Initialization is seeded at 42. The batch shuffler and the location draws use their own generators seeded at 42. Fully connected widths 784, 512, 256, 128, 10. Each hidden stage uses BatchNorm1d, ReLU and dropout with probability 0.30. Loss is mean cross-entropy. AdamW uses the PyTorch default betas and weight decay 0.01. Cosine annealing steps once per epoch over 30 epochs from 0.0025 toward 0.00005. Batch size 256 gives 211 steps per epoch, or 6,330 in total. The lowest validation loss was at epoch 30.
+Two training-only regularizers act on the first linear layer's weights. Their positions follow the 28 by 28 pixel layout. Each hidden unit receives a fixed random reference location with x and y each uniform from 2.5 to 24.5, x coordinates drawn first. For distance d from that location in pixels, the post-update multiplier is max(0.05, 1 − 9 × 0.0025 × (d/12)^4). Then each weight moves a fraction 0.007 × (current learning rate / 0.0025) toward the average of its 3 by 3 neighborhood in the same neuron's weights, counting only valid positions. Neither operation is part of the forward pass. All connections remain trainable.
+Settings differ across trials, so these comparisons cannot isolate one cause of improvement.
+
+Records
+comparison.csv contains all eight follow-up candidates and the matched local baseline. The winning row is mix. Selected by lowest MNIST validation loss among the candidates. The original Part 5 evaluation and the separate scoring script agreed on all 10,300 predictions. Verification metadata includes hashes of the notebook and class images.
+
+Reading
+https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html
+https://docs.pytorch.org/docs/2.12/generated/torch.nn.Dropout.html
+https://docs.pytorch.org/docs/2.12/generated/torch.nn.BatchNorm1d.html
+https://docs.pytorch.org/docs/2.12/generated/torch.optim.AdamW.html

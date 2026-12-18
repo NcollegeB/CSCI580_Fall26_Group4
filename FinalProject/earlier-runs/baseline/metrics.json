@@ -1,0 +1,25 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.15.0+cpu",
+  "vision": "0.29.2+cpu",
+  "torch_threads": 2,
+  "torch_interop_threads": 1,
+  "seed": 42,
+  "validation": {
+    "learning_rate": 0.001,
+    "epoch": 5,
+    "train_loss": 0.09903643453617891,
+    "train_accuracy": 0.9686666666666667,
+    "validation_loss": 0.13296347624063493,
+    "validation_accuracy": 0.9615
+  },
+  "mnist_test_count": 10000,
+  "mnist_test_correct": 9614,
+  "mnist_test_accuracy": 0.9614,
+  "mnist_test_loss": 0.11870757299736143,
+  "class_test_count": 300,
+  "class_test_correct": 196,
+  "class_test_accuracy": 0.6533333333333333,
+  "checkpoint_sha256": "e3f224320377926797234c16bcc69a79c707bc916bf3262a35de8bcb01278aa8"
+}

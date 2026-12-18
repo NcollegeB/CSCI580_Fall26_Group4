@@ -1,0 +1,38 @@
+{
+  "name": "wide",
+  "n_params": 537354,
+  "val_loss": 0.05529375374317169,
+  "val_correct": 5906,
+  "mnist_test_loss": 0.05345531180500984,
+  "mnist_correct": 9849,
+  "class_correct": 218,
+  "class_count": 300,
+  "by_group": [
+    18,
+    14,
+    23,
+    30,
+    29,
+    22,
+    21,
+    14,
+    23,
+    5,
+    19
+  ],
+  "by_digit": [
+    21,
+    22,
+    25,
+    24,
+    23,
+    23,
+    22,
+    21,
+    17,
+    20
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "7647cc685b7dd83e8305c5bc50ea1ecb59df955de6d8e434a2c891243caba744",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

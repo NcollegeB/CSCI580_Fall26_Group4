@@ -1,0 +1,78 @@
+{
+  "training_batch_size": 128,
+  "validation_batch_size": 64,
+  "seed": 42,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "epochs": 5,
+  "training_examples": 54000,
+  "validation_examples": 6000,
+  "validation_indices_sha256": "3d897a81a1c38a3ed2d65d583107191f7e02e909979226308044375364914248",
+  "train_steps_per_epoch": 422,
+  "total_optimizer_steps": 2110,
+  "device": "CPU",
+  "torch_threads": 2,
+  "torch_interop_threads": 1,
+  "python": "3.13.14",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f",
+  "checkpoint_sha256": "8fdd449847c12cb3b3d0ed8039ce9c718f6d39be7bd51ab107e25a130cbdbff9",
+  "selected_epoch": 5,
+  "selected": {
+    "learning_rate": 0.001,
+    "epoch": 5,
+    "train_loss": 0.12253548181056977,
+    "train_accuracy": 0.9628148148148148,
+    "validation_loss": 0.13639306794603664,
+    "validation_accuracy": 0.9596666666666667
+  },
+  "elapsed_seconds": 73.82,
+  "metrics_by_epoch": [
+    {
+      "epoch": 1,
+      "train_loss": 0.479374633886196,
+      "train_accuracy": 0.8609629629629629,
+      "validation_loss": 0.2957800426483154,
+      "validation_accuracy": 0.9146666666666666,
+      "optimizer_steps_in_epoch": 422,
+      "cumulative_steps": 422
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.24334177309053914,
+      "train_accuracy": 0.9271481481481482,
+      "validation_loss": 0.21994864690303803,
+      "validation_accuracy": 0.933,
+      "optimizer_steps_in_epoch": 422,
+      "cumulative_steps": 844
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.18149341622546866,
+      "train_accuracy": 0.9457222222222222,
+      "validation_loss": 0.18927518359820047,
+      "validation_accuracy": 0.9435,
+      "optimizer_steps_in_epoch": 422,
+      "cumulative_steps": 1266
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1464839771412037,
+      "train_accuracy": 0.9561666666666667,
+      "validation_loss": 0.1560312597354253,
+      "validation_accuracy": 0.9551666666666667,
+      "optimizer_steps_in_epoch": 422,
+      "cumulative_steps": 1688
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.12253548181056977,
+      "train_accuracy": 0.9628148148148148,
+      "validation_loss": 0.13639306794603664,
+      "validation_accuracy": 0.9596666666666667,
+      "optimizer_steps_in_epoch": 422,
+      "cumulative_steps": 2110
+    }
+  ]
+}

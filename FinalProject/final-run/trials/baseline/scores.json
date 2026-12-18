@@ -1,0 +1,38 @@
+{
+  "name": "baseline",
+  "n_params": 109386,
+  "val_loss": 0.10036461055278778,
+  "val_correct": 5827,
+  "mnist_test_loss": 0.09084247052669525,
+  "mnist_correct": 9731,
+  "class_correct": 209,
+  "class_count": 300,
+  "by_group": [
+    18,
+    10,
+    23,
+    28,
+    29,
+    19,
+    21,
+    17,
+    20,
+    5,
+    19
+  ],
+  "by_digit": [
+    22,
+    21,
+    24,
+    24,
+    24,
+    21,
+    16,
+    21,
+    19,
+    17
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "6f71f97d09f9e0cb8c5a45202c06f1d757b0b72e64a22a584ee44c11c876099b",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

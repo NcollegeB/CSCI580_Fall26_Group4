@@ -1,0 +1,38 @@
+{
+  "name": "layerN",
+  "n_params": 378442,
+  "val_loss": 0.05164872854948044,
+  "val_correct": 5903,
+  "mnist_test_loss": 0.05067988857626915,
+  "mnist_correct": 9857,
+  "class_correct": 219,
+  "class_count": 300,
+  "by_group": [
+    20,
+    14,
+    24,
+    27,
+    29,
+    20,
+    20,
+    16,
+    24,
+    6,
+    19
+  ],
+  "by_digit": [
+    22,
+    21,
+    27,
+    26,
+    22,
+    24,
+    17,
+    20,
+    21,
+    19
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "3f306eaac93abdaa4f8eabd0c31feaace40aa45090a2895c953264869e1de303",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

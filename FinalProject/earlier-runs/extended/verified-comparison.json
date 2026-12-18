@@ -1,0 +1,32 @@
+{
+  "first_5_epoch_histories_exact_match": true,
+  "5_epoch_checkpoint_tensors_exact_match": true,
+  "selected_by_budget": {
+    "5": {
+      "learning_rate": 0.001,
+      "epoch": 5,
+      "train_loss": 0.09903643453617891,
+      "train_accuracy": 0.9686666666666667,
+      "validation_loss": 0.13296347624063493,
+      "validation_accuracy": 0.9615,
+      "selected_training_iterations": 4220,
+      "checkpoint": "mnist-mlp-lr-0.001-budget-5.pt",
+      "sha256": "e10c4d54578786e877c3140412aee0db4bd8cd9d127dad5708423b1bda90c753"
+    },
+    "10": {
+      "learning_rate": 0.001,
+      "epoch": 10,
+      "train_loss": 0.0561384406398154,
+      "train_accuracy": 0.9814259259259259,
+      "validation_loss": 0.10036461089551449,
+      "validation_accuracy": 0.9711666666666666,
+      "selected_training_iterations": 8440,
+      "checkpoint": "mnist-mlp-lr-0.001-budget-10.pt",
+      "sha256": "6f71f97d09f9e0cb8c5a45202c06f1d757b0b72e64a22a584ee44c11c876099b"
+    }
+  },
+  "test_count_verification": {
+    "MNIST": 9731,
+    "class PNGs": 209
+  }
+}

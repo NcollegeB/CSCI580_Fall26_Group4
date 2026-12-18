@@ -1,0 +1,22 @@
+Group 4    /    CSCI 580    /    December 16, 2026
+Handwritten digit classification — experiment records
+
+Read all-local-epochs.csv for the 30 distinct training records across four configurations. Accuracy columns use a 0–1 scale. The local 5-epoch baseline separately reproduced the first five epochs of both 64-image trials. See extended/verified-comparison.json for the checks.
+
+Original results
+    The submitted presentation's results slide and Classifier.ipynb at commit cb38291 give 9,630 of 10,000 MNIST images and 199 of 300 class images correct. Its original model weights were unavailable. Every checkpoint in this archive comes from the follow-up experiments.
+
+Local results
+    Seed 42, Adam, 54,000 training examples, 6,000 validation examples, two CPU threads, one inter-op thread. The model, splits, preprocessing and optimizer came from the group's existing notebook. Training uses the same random seed for initialization and shuffling. Validation uses batches of 64. Actual data and environment details are recorded in baseline/reproduction-provenance.json and baseline/metrics.json.
+    At each of the two epoch limits, choose the lowest validation loss across learning rates 0.001 and 0.0003 with training batch size 64. Both winners used 0.001. Test each winner on the same 10,000 MNIST images and 300 class images. See paired-class-predictions.csv for the per-image comparison. The two other batch sizes are validation-only checks.
+    Local baseline at epoch 5    9,614/10,000 MNIST    196/300 class
+    Local result at epoch 10    9,731/10,000 MNIST    209/300 class
+
+Files
+    baseline/         Metrics, predictions, environment and data hashes from the 5-epoch check.
+    extended/         Training history, four weight files, verification, and evaluation of the 10-epoch winner. The best 10-epoch file is mnist-mlp-lr-0.001-budget-10.pt. The model uses the Part 3 architecture. The .pt files hold PyTorch state dictionaries.
+    batch-32/ and batch-128/    Records and selected weights at 0.001 after 5 epochs.
+    charts/           Figures for the follow-up comparison.
+
+Notebook and 300 image snapshot
+https://github.com/NcollegeB/CSCI580_Fall26_Group4/tree/cb3829118c50d376ac1776fbeb6027b90b70c552/FinalProject

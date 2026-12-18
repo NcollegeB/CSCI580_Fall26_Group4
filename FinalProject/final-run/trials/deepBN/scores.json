@@ -1,0 +1,38 @@
+{
+  "name": "deepBN",
+  "n_params": 569226,
+  "val_loss": 0.05481575056910515,
+  "val_correct": 5915,
+  "mnist_test_loss": 0.05667581781744957,
+  "mnist_correct": 9861,
+  "class_correct": 225,
+  "class_count": 300,
+  "by_group": [
+    18,
+    16,
+    24,
+    30,
+    29,
+    21,
+    23,
+    16,
+    23,
+    5,
+    20
+  ],
+  "by_digit": [
+    23,
+    21,
+    26,
+    25,
+    23,
+    25,
+    22,
+    21,
+    18,
+    21
+  ],
+  "normalized_input_sha256": "d894179b931da2b58a111105a716dcde07f51e6af5d183eae95957c85b30b5ed",
+  "weight_sha256": "30fb1279fd21da52f07100e8a634932b912bd4e159e6e0a75f91c476025135fa",
+  "notebook_sha256": "6809618a2f9c3ad48568b0798091d479defa47f6fc62d45541014c975238614f"
+}

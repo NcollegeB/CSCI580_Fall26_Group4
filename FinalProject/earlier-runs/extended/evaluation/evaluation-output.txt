@@ -1,0 +1,76 @@
+Image Batches shape: torch.Size([64, 1, 28, 28])
+Label Batches shape: torch.Size([64])
+pixel Range: -1.0 1.0
+Model output shape: [64, 10]
+Cross-entropy check: 2.3269
+Trainable parameters: 109,386
+Test loss 0.0908, accuracy 97.31%
+Scored 10,000 MNIST test images.
+Scored 300 class images from 11 groups.
+ group  member  actual  predicted
+     1       1       0          0
+     1       2       0          0
+     1       3       0          3
+    10       1       0          3
+    11       2       0          0
+            images  correct accuracy error rate
+dataset                                        
+MNIST test   10000     9731   97.31%      2.69%
+Class PNGs     300      209   69.67%     30.33%
+Group 1         30       18   60.00%     40.00%
+Group 2         30       10   33.33%     66.67%
+Group 3         30       23   76.67%     23.33%
+Group 4         30       28   93.33%      6.67%
+Group 5         30       29   96.67%      3.33%
+Group 6         30       19   63.33%     36.67%
+Group 7         30       21   70.00%     30.00%
+Group 8         30       17   56.67%     43.33%
+Group 9         30       20   66.67%     33.33%
+Group 10        10        5   50.00%     50.00%
+Group 11        20       19   95.00%      5.00%
+
+MNIST test by digit
+              images accuracy    F1
+actual digit                       
+0                980   99.39% 0.982
+1               1135   98.85% 0.990
+2               1032   96.80% 0.972
+3               1010   98.22% 0.968
+4                982   98.98% 0.970
+5                892   93.95% 0.966
+6                958   97.60% 0.976
+7               1028   96.21% 0.971
+8                974   97.02% 0.966
+9               1009   95.64% 0.967
+
+Class PNGs by digit
+              images accuracy    F1
+actual digit                       
+0                 30   73.33% 0.830
+1                 30   70.00% 0.737
+2                 30   80.00% 0.787
+3                 30   80.00% 0.667
+4                 30   80.00% 0.738
+5                 30   70.00% 0.609
+6                 30   53.33% 0.653
+7                 30   70.00% 0.656
+8                 30   63.33% 0.691
+9                 30   56.67% 0.618
+
+F1 for each class group (columns are digits)
+actual digit    0     1     2     3     4     5     6     7     8     9
+Group 1       0.8  0.80  0.67  0.50  0.50  0.57  0.40  0.44  0.80  0.67
+Group 2       0.5  0.40  0.50  0.50  0.67  0.00  0.00  0.33  0.29  0.00
+Group 3       0.8  1.00  0.75  0.67  1.00  0.80  0.80  0.67  0.80  0.50
+Group 4       1.0  0.80  1.00  0.86  1.00  1.00  1.00  0.67  1.00  1.00
+Group 5       1.0  1.00  1.00  1.00  1.00  0.86  0.80  1.00  1.00  1.00
+Group 6       0.8  0.67  1.00  0.44  0.60  0.40  0.50  1.00  0.40  0.50
+Group 7       1.0  0.80  1.00  0.67  0.33  0.50  0.86  0.67  0.80  0.33
+Group 8       0.8  0.50  0.40  0.86  0.67  0.75  0.00  0.40  0.40  0.50
+Group 9       0.8  0.67  0.80  0.80  0.80  0.46  0.80  0.57  0.80  0.50
+Group 10      0.0  0.00  0.00  0.00  0.67  1.00  0.00  0.67  0.67  1.00
+Group 11      1.0  1.00  1.00  0.80  1.00  1.00  1.00  1.00  0.67  1.00
+
+MNIST accuracy minus class accuracy: +27.64 percentage points.
+Class handwriting: 91 mistakes in 300 images.
+Most common error: true 9 predicted as 4 (6 images).
